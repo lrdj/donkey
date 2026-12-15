@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fossil labels to print</title>
+<style>
+  /* Fonts are ones that ship with macOS, so the page needs no network.
+     Script: Snell Roundhand. Text: Baskerville. */
+  :root {
+    --ink: #4a2c12;          /* sepia, near iron-gall brown */
+    --paper: #f3ead6;        /* cream, shown on screen only */
+    --script: "Snell Roundhand", "Apple Chancery", cursive;
+    --text: Baskerville, "Big Caslon", "Hoefler Text", Georgia, serif;
+  }
+  @page { size: A4; margin: 12mm; }
+  body { margin: 0; padding: 12mm; font-family: var(--text); color: var(--ink); background: #ddd6c6; }
+
+  .help { font-family: system-ui, sans-serif; color: #222; background: #fff; max-width: 186mm;
+          padding: 4mm 6mm; margin: 0 0 8mm; line-height: 1.45; font-size: 11pt; }
+  .help h1 { font-size: 14pt; margin: 0 0 2mm; }
+  .help ul { margin: 2mm 0; padding-left: 5mm; }
+
+  .sheet { width: 186mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+
+  .label, .title-card { background: var(--paper); border: 0.4mm solid var(--ink); outline: 0.15mm solid var(--ink);
+                        outline-offset: -1.4mm; break-inside: avoid; box-sizing: border-box; }
+
+  /* the large card for the head of the frame */
+  .title-card { grid-column: 1 / -1; padding: 6mm 8mm 5mm; text-align: center; }
+  .title-card .name { font-family: var(--script); font-size: 34pt; line-height: 1.1; margin: 0; }
+  .title-card .where { font-size: 11pt; letter-spacing: .28em; text-transform: uppercase; margin: 3mm 0 0; }
+  .title-card .who { font-style: italic; font-size: 12pt; margin: 2mm 0 0; }
+
+  /* specimen labels */
+  .label { height: 40mm; padding: 3.2mm 4mm 2.6mm; display: flex; flex-direction: column; }
+  .label .head { font-size: 6.5pt; letter-spacing: .22em; text-transform: uppercase; text-align: center;
+                 border-bottom: 0.15mm solid var(--ink); padding-bottom: 1mm; margin: 0; }
+  .label .name { font-family: var(--script); font-size: 17pt; line-height: 1.05; text-align: center; margin: 2mm 0 0; }
+  .label .what { font-style: italic; font-size: 8.5pt; line-height: 1.2; text-align: center; margin: 1mm 0 0; }
+  .label .foot { margin: auto 0 0; font-size: 7.5pt; display: flex; gap: 2mm; align-items: flex-end; }
+  .label .foot span.fill { flex: 1; border-bottom: 0.2mm dotted var(--ink); min-height: 3.6mm; }
+  .label .foot span.short { flex: 0 0 11mm; }
+
+  /* screen-only marker on the labels whose identification still needs checking */
+  .check { position: relative; }
+  .check::after { content: "check first"; position: absolute; top: -2.4mm; right: 2mm; font: bold 7pt system-ui, sans-serif;
+                  color: #fff; background: #b3261e; padding: .4mm 1.6mm; border-radius: 1mm; }
+
+  [contenteditable]:focus { outline: 0.3mm dashed #b3261e; outline-offset: 0.6mm; }
+
+  @media print {
+    body { padding: 0; background: none; }
+    .help, .check::after { display: none; }
+    /* print on cream stock: the screen tint is dropped so the paper does the work */
+    .label, .title-card { background: none; }
+    #tint:checked ~ .sheet .label, #tint:checked ~ .sheet .title-card {
+      background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #skip:checked ~ .sheet .check { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<input type="checkbox" id="tint" hidden>
+<input type="checkbox" id="skip" hidden>
+
+<div class="help">
+  <h1>Fossil labels to print</h1>
+  <ul>
+    <li>Every line of text on a label can be clicked and retyped before printing. Nothing typed here is saved to the file.</li>
+    <li>The dotted lines after "Coll." and "Date" are left empty for names and a year, to be typed in or written by hand in brown ink.</li>
+    <li>Print at 100% scale on A4, on cream or ivory laid paper if you have it, then cut along the outer rule. Labels are 59mm by 40mm.</li>
+    <li>Labels flagged "check first" carry an identification that was a guess from the photos. The flag does not print.</li>
+    <li>Names are the ones a collector of the 1840s would have written. Modern names: Belemnites is probably Passaloteuthis, and Ammonites planicosta is now Promicroceras planicosta.</li>
+  </ul>
+  <label for="tint"><input type="checkbox" onclick="document.getElementById('tint').checked=this.checked"> Print the cream tint (for white paper)</label><br>
+  <label for="skip"><input type="checkbox" onclick="document.getElementById('skip').checked=this.checked"> Leave the "check first" labels out of the print</label>
+</div>
+
+<div class="sheet">
+
+  <div class="title-card">
+    <p class="name" contenteditable>Fossils of the Lias</p>
+    <p class="where" contenteditable>Charmouth, Dorset</p>
+    <p class="who" contenteditable>Collected upon the beach by &hellip;</p>
+  </div>
+
+  <!-- belemnites: one label per row of the mount -->
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Belemnites sp.</p>
+    <p class="what" contenteditable>Guards of an extinct cuttle-fish; the &ldquo;thunderbolts&rdquo; of the country people</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Belemnites sp.</p>
+    <p class="what" contenteditable>Guards, of the stouter form</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Belemnites sp.</p>
+    <p class="what" contenteditable>Guards, of the slender form</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Belemnites sp.</p>
+    <p class="what" contenteditable>Guards, rolled and worn by the sea</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+
+  <!-- ammonites -->
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Ammonites sp.</p>
+    <p class="what" contenteditable>A &ldquo;snake-stone&rdquo;, entire, in its matrix</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label check">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Ammonites planicosta, Sow.</p>
+    <p class="what" contenteditable>Portion of a whorl, showing the ribs</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Ammonites sp.</p>
+    <p class="what" contenteditable>Fragment of a whorl, strongly ribbed</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Ammonites sp.</p>
+    <p class="what" contenteditable>Fragment of a whorl, strongly ribbed</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+
+  <!-- nodules -->
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Iron pyrites</p>
+    <p class="what" contenteditable>Nodules washed from the Lias clay</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Iron pyrites</p>
+    <p class="what" contenteditable>Nodules washed from the Lias clay</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label check">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Iron pyrites</p>
+    <p class="what" contenteditable>Nodule bearing the impression of an Ammonite</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+
+  <!-- the uncertain pieces -->
+  <div class="label check">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Pentacrinites sp.</p>
+    <p class="what" contenteditable>Portion of the stem of a stone-lily, or encrinite</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label check">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Lias limestone</p>
+    <p class="what" contenteditable>Pebble retaining the mould of a Belemnite</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label check">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>Lias limestone</p>
+    <p class="what" contenteditable>Pebble bored by the piddock, Pholas</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+
+  <!-- blanks for anything else -->
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>&nbsp;</p>
+    <p class="what" contenteditable>&nbsp;</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>&nbsp;</p>
+    <p class="what" contenteditable>&nbsp;</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>&nbsp;</p>
+    <p class="what" contenteditable>&nbsp;</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+  <div class="label">
+    <p class="head" contenteditable>Lower Lias &middot; Charmouth, Dorset</p>
+    <p class="name" contenteditable>&nbsp;</p>
+    <p class="what" contenteditable>&nbsp;</p>
+    <p class="foot">Coll. <span class="fill" contenteditable></span> Date <span class="fill short" contenteditable></span></p>
+  </div>
+
+</div>
+</body>
+</html>
