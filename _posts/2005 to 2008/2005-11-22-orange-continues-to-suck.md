@@ -7,7 +7,8 @@ description: "Been reading about the Orange home screen on Symbian phones. &#822
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

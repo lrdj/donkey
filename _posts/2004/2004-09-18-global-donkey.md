@@ -7,7 +7,8 @@ description: "From georgetown.edu Afrikaans hie-h&ocirc; Albanian i-a i-a Arabic
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

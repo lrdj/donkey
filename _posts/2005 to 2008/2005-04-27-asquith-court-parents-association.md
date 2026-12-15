@@ -7,7 +7,8 @@ description: "There has been a real grassroots effort by the parents of kids at 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

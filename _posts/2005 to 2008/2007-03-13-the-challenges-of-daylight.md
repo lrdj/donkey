@@ -7,7 +7,8 @@ description: "So doesn&#8217;t anybody else think this daylight savings time (DS
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "antichrist"
   - "daylightsavingstime"

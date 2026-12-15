@@ -7,7 +7,8 @@ description: "The ever-groovy Mark (@redeye) links to this funky service. I&#821
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Business transformation"
+categories:
+  - "Business transformation"
 tags:
   - "twitter"
   - "discovery"

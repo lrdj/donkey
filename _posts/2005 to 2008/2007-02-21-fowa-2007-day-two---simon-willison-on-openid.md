@@ -7,7 +7,8 @@ description: " (This is a Textile rendition of my OmniOutliner file) Not a niche
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "FOWA"
   - "FOWALondon07"

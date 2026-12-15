@@ -7,7 +7,8 @@ description: "Just so I know, exactly what hapened to make the amount of comment
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

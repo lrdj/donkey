@@ -7,7 +7,8 @@ description: " Thanks Pliny&#8230;"
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Linkage"
+categories:
+  - "Linkage"
 tags:
   - "bird and fortune"
   - "credit crunch"

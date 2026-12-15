@@ -7,7 +7,8 @@ description: "You know it doesn&#8217;t get more cutting edge than this. First, 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "firmware2.0"
   - "ifart"

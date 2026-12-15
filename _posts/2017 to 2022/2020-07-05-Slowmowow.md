@@ -6,7 +6,8 @@ tags:
  - Steve
  - Family
  - "slo-mo"
-category: "Our story"
+categories:
+  - "Our story"
 author: dug
 ---
 

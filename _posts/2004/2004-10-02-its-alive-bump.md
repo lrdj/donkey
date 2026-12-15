@@ -7,7 +7,8 @@ description: " Ok, this made my day -- -) It&#8217;s a proper Newton web server 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

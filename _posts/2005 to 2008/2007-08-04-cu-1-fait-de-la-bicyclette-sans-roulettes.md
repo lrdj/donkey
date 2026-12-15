@@ -7,7 +7,8 @@ description: "Well, I didn&#8217;t have the camera with me but this morning we p
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 tags:
   - "bicycle"
   - "bike"

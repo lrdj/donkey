@@ -7,7 +7,8 @@ description: "13874746"
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

@@ -7,7 +7,8 @@ description: "eBay and Kaboodle Partner on MyCollectibles - Mashable*&#8230;"
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

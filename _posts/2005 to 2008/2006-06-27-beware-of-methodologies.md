@@ -7,7 +7,8 @@ description: "Just came across a fabulous post by Joel Spolsky from back in 2001
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

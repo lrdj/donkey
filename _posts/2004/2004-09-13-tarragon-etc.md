@@ -7,7 +7,8 @@ description: "Given that I have no prior knowledge of gardening beyond the long 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

@@ -7,7 +7,8 @@ description: "You know, I just twittered this, but I get the odd S60 developer r
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "basestation"
   - "bridge"

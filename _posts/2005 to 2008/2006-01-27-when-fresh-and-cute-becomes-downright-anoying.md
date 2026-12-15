@@ -7,7 +7,8 @@ description: " When your javascript goes wrong it just makes you look sad. I swe
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

@@ -7,7 +7,8 @@ description: " 07 -- 30 good catch-up meeting with Agathe near République 11 --
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 tags:
   - "cfdt"
   - "cgt"

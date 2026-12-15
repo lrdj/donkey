@@ -7,7 +7,8 @@ description: "A fan of Feynman writes an uplifting tribute --  Richard Feynman -
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "electricvehicle"
   - "ev"

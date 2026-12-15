@@ -7,7 +7,8 @@ description: " Well, it&#8217;s not very Christmassy but Nick was transferring p
 
 image: images/CU-1_wedding.jpg
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 tags:
   - "wedding dress"
   - "Christmas"

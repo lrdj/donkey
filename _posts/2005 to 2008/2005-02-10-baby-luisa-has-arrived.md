@@ -7,7 +7,8 @@ description: " The latest from Andy and Michaela  -- -) Dear All. sorry for taki
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

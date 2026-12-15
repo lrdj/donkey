@@ -7,7 +7,8 @@ description: "Just got this from the Movable Type developer list Coming soon -- 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

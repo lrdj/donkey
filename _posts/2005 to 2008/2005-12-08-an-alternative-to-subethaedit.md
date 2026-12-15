@@ -2,7 +2,8 @@
 title: "An alternative to SubEthaEdit?"
 date: 2005-12-08 12:35:44
 image: images/synchroedit.png
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 author: dug
 ---
 

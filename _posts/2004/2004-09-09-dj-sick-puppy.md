@@ -7,7 +7,8 @@ description: "Having the stereo in my flat hooked up with AirTunes is beginning 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

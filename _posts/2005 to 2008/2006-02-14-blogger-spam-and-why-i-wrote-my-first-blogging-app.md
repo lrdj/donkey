@@ -7,7 +7,8 @@ description: "In days of yore, before Donkey was published using movabletype, I 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

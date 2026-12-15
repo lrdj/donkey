@@ -7,7 +7,8 @@ description: " I&#8217;m just about to join a trial with a company called Cognim
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

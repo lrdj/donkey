@@ -7,7 +7,8 @@ description: "So it&#8217;s sorted Lifesaver Baby and Children Saturday 4 Septem
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

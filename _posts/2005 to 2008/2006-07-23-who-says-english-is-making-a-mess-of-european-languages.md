@@ -7,7 +7,8 @@ description: "I love this use of as big as a house on this Italian forum iMovie 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

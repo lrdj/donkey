@@ -7,7 +7,8 @@ description: " More fantastic visualisation voodoo from Dion Hinchcliffe. This o
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "network effects"
   - "network potential"

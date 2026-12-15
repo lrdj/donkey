@@ -7,7 +7,8 @@ description: "You may remember, a wee while ago I did the CSS implementation of 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

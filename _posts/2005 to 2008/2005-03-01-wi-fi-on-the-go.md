@@ -7,7 +7,8 @@ description: "Just wanted to register my surprise at the poor quality of BTOpenz
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

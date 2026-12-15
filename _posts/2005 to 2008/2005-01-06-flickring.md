@@ -7,7 +7,8 @@ description: "Have been playing with Flickr and it&#8217;s bloody brilliant  -- 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 author: dug
 ---
 

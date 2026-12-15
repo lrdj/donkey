@@ -7,7 +7,8 @@ description: "(Family thoughts, you tech readers may want to skip this post) So 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 tags:
   - "barnet"
   - "family"

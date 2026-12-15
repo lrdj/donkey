@@ -8,7 +8,8 @@ tags:
  - vision
  - scope
  - "Service Design"
-category: "Things Dug cares about"
+categories:
+  - "Things Dug cares about"
 author: dug
 ---
 > It's only when you get the whole picture, 

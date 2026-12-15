@@ -7,7 +7,8 @@ description: "Just when you thought you were safe from bouncing CU-1s, these thr
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

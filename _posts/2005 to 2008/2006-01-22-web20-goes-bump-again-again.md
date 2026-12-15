@@ -7,7 +7,8 @@ description: " Sunday night and Flickr is displaying the above&#8230; I&#8217;ll
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

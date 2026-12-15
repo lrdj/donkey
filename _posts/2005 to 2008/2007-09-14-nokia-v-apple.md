@@ -7,7 +7,8 @@ description: "If Nokia were running the US Federal Emergency Management Agency, 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "apple"
   - "competition"

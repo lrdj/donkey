@@ -7,7 +7,8 @@ description: "Right. So that settles it then. Unless I can&#8217;t spell;-)&#823
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

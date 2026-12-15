@@ -7,7 +7,8 @@ description: "Just re-read that last post. What a load of pants, let me try agai
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 tags:
   - "censorship"
   - "flickr"

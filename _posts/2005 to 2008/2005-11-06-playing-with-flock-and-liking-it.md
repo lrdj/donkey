@@ -7,7 +7,8 @@ description: "Blog This!You can easily blog interesting web content with Flock, 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

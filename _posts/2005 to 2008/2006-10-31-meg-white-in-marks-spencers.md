@@ -7,7 +7,8 @@ description: " I&#8217;ve walked past this mannequin (is that the word?) for a w
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 tags:
   - "manequins"
   - "meg"

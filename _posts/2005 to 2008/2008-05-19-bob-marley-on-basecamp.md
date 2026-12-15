@@ -7,7 +7,8 @@ description: ""
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 
 author: dug
 ---

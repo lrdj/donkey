@@ -7,7 +7,8 @@ description: " Total fabulousness, now that&#8217;s what I call a desktop. (get 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 tags:
   - "bigbrother"
   - "cbb"

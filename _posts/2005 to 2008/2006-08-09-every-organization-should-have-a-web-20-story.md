@@ -7,7 +7,8 @@ description: "More good stuff from Dion Hinchcliffe. Does every organization nee
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

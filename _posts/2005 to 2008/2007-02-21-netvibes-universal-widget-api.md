@@ -7,7 +7,8 @@ description: " Yay! a bit of a scoopy news-flash, Netvibes just announced the la
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 tags:
   - "api"
   - "netvibes"

@@ -7,7 +7,8 @@ tags:
  - capitalism
  - circulareconomy
  - customerexperience
-category: "Things Dug cares about"
+categories:
+  - "Things Dug cares about"
 author: dug
 ---
 

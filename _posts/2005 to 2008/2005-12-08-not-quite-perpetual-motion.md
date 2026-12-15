@@ -7,7 +7,8 @@ description: "Can one use the flow created by the cyclical capilary action gener
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

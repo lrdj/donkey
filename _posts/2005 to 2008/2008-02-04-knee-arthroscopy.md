@@ -7,7 +7,8 @@ description: "So I&#8217;ve now had the pleasure of being slid into an MRI and i
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 tags:
   - "arthroscopy"
   - "Bristol"

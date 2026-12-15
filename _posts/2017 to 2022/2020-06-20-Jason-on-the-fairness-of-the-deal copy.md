@@ -11,7 +11,8 @@ tags:
  - customerexperience
  - "hey.com"
  - "Jason Fried"
-category: "Things Dug cares about"
+categories:
+  - "Things Dug cares about"
 author: dug
 ---
 

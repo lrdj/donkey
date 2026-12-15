@@ -7,7 +7,8 @@ description: "Apache on Symbian. Just imagine what you could do with that (updat
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---

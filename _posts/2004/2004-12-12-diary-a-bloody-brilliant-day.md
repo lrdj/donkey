@@ -7,7 +7,8 @@ description: " Temperature 6&deg; overcast + foggy Icknield Way between Britwell
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 
 author: dug
 ---

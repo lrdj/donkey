@@ -7,7 +7,8 @@ description: "Flickr --  Give the Gift of Flickr&#8230;"
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Pictures"
+categories:
+  - "Pictures"
 tags:
   - "collaborative media"
   - "flickr"

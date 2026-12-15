@@ -7,7 +7,8 @@ description: "Wey hey! Nicki has scored our little familly an all-expenses-paid 
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Family"
+categories:
+  - "Family"
 author: dug
 ---
 

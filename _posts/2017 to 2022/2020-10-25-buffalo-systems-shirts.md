@@ -8,7 +8,8 @@ tags:
  - layering
  - paddling
  - canoe
-category: "Things Dug cares about"
+categories:
+  - "Things Dug cares about"
 author: dug
 ---
 > Special 6 Shirt

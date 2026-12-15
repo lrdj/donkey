@@ -7,7 +7,8 @@ description: "Flickr is currently displaying the following header message on all
 
 image: images/defaultThumbnail.png
 alt: ""
-category: "Techno-bollocks"
+categories:
+  - "Techno-bollocks"
 
 author: dug
 ---
