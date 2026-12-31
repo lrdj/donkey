@@ -1,6 +1,5 @@
 ---
 title: "Set dressing"
-date: 2026-12-30 12:00:00 +0000
 description: "Dug wonders whether the state could charm the super-rich into paying for the view from their window, instead of chasing them for tax they are good at avoiding."
 categories:
   - "Things Dug cares about"
