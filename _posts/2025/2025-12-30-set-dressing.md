@@ -28,4 +28,6 @@ Now the richer you get the less of your gain turns up as income, and the more ro
 
 They sort of do it already. If you buy on a private estate and you pay a service charge for the factors, the tree surgeons, and the man on the gate. Own a stately home and you get let off inheritance tax if you let the punters in.
 
-Also apparently the rich of ancient Athens paid for the city-state's warships out of their own pockets and competed over who did it most lavishly... Don't think HMRC thinks in these terms today. Maybe it could. No idea what a set dressing fee would actually look like--prob not one fee at all, more a bunch of levies and partnerships with schools and charities. Little more than a hunch at this stage...
+Also apparently the rich of ancient Athens paid for the city-state's warships out of their own pockets and competed over who did it most lavishly... Don't think HMRC thinks in these terms today. Maybe it could. No idea what a set dressing fee would actually look like--prob not one fee at all, more a bunch of levies and partnerships with schools and charities. 
+
+Little more than a hunch at this stage...
