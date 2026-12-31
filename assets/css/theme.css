@@ -656,6 +656,13 @@ article {
 	line-height:1.86;
     font-family:Lora;
 }
+/* credit note under the scraped berg.com slides: set in the site's sans
+   stack so it reads as a note about the page, not part of the talk */
+.slide-credit {
+    font-family: "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+    line-height: 1.5;
+    color: #6c757d;
+}
 .article-headline {
     font-family: Georgia,Times,"Times New Roman",serif;
     font-size: 3.2rem;

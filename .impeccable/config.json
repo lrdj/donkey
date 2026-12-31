@@ -2,7 +2,8 @@
   "detector": {
     "ignoreRules": [],
     "ignoreFiles": [
-      "ala155.html"
+      "ala155.html",
+      "_site/**"
     ],
     "ignoreValues": []
   }
