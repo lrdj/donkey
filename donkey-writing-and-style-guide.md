@@ -5,7 +5,7 @@ voice. Dug enjoys writing and normally does it himself. This file exists for
 the occasional moment he wants to capture but has no time for, so that a draft
 comes back close enough to the real thing that he only has to tweak it.
 
-Excluded from the Jekyll build via `_config.yml`. Last revised 6 November 2026.
+Excluded from the Jekyll build via `_config.yml`. Last revised 25 December 2026.
 
 ## What the blog is
 
@@ -105,8 +105,14 @@ remember this but...". No audience in mind. Handle with care.
   little more composed, with a setup line and a turn, but that is the
   platform, not the house style.)
 - Explaining a reference. If he says Adnams, the reader knows or looks it up.
-- Emotional language stated outright. Feeling is shown by what he chose to
-  record, not by adjectives.
+- Telling the reader what a moment means, or what he wants them to feel.
+  The blog is a log kept on the web, and the editorial understanding comes
+  mostly from seeing what is logged. His own state is part of the log, in
+  plain words: "I stood with her for a while and talked with her and cried",
+  "I just wanted to kick myself", "That was a bit wonderful:-)". Keep those.
+  Cut the moral, the significance and the adjectives. (He does sometimes
+  argue a moral point himself, mostly in register 3; a draft should not do
+  it for him.)
 - Headers inside a post.
 
 ## Front matter
@@ -218,8 +224,15 @@ opinion or a prediction in his mouth; report what the page says.
 
 Draft ended "Wanted you to know I was paying attention." He replaced it with
 "No idea what happens next but I guess you'll know by the time you read
-this:-)". The feeling was stated outright, which the guide already says not
-to do, and the model did it anyway. The smiley and the wry line do that work.
+this:-)". The draft told the children what the post meant, which the guide
+already says not to do, and the model did it anyway. The smiley and the wry line do that work.
 The future reader is acknowledged obliquely, never earnestly.
 
 The typo in "surpises" was his and stayed.
+
+**Knife post, 25 December 2026.** Drafted from a voice memo. The draft left
+out "it was quite moving" and would have left out that he was crying and had
+stepped out of the house to record it, because the guide then said no emotion
+stated outright. That was too strict. What happened to him is loggable, the
+same as the weather: "Stepped out of the house because I could feel the tears
+coming" belongs in the post. What the knife means does not.
