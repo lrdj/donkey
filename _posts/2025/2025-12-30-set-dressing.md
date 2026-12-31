@@ -1,5 +1,7 @@
 ---
 title: "Set dressing"
+image: "images/oligarch.webp"
+alt: "A vast marble-floored reception room with crystal chandeliers, gilded plasterwork, a grand piano and heavy leather sofas, and not a window in sight"
 description: "Dug wonders whether the state could charm the super-rich into paying for the view from their window, instead of chasing them for tax they are good at avoiding."
 categories:
   - "Things Dug cares about"
