@@ -15,7 +15,7 @@ tags:
   - "impot"
   - "revenu"
   - "tax"
-  - "taxation"
+  - "tax"
 author: dug
 ---
 
